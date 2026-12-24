@@ -1,0 +1,19 @@
+{
+	"manifest": 1,
+	"slug": "worldline-gateway",
+	"name": "Worldline",
+	"version": "1.0.0",
+	"description": "Take payments with Worldline Online Payments: cards (including Cartes Bancaires), wallets and local methods, on Worldline’s hosted checkout.",
+	"author": "ZestCart",
+	"author_url": "https://zestcart.io",
+	"text_domain": "worldline-gateway",
+	"requires": {
+		"zestcart": "0.1",
+		"php": "8.1",
+		"wp": "6.7"
+	},
+	"bootstrap": "src/bootstrap.php",
+	"permissions": [
+		"payments"
+	]
+}
